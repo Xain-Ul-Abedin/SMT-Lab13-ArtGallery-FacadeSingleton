@@ -1,0 +1,19 @@
+﻿=====================================================================
+  ONLINE ART GALLERY - FACADE & SINGLETON PATTERNS (LAB 13)
+=====================================================================
+
+[1] Singleton Pattern - GalleryConfiguration Identity Check
+  Gallery Name       : Online Art Gallery
+  Currency / TaxRate : USD / 5%
+  Same Instance?     : True
+  HashCode Match     : 37095509 == 37095509
+
+[2] Facade Pattern - Simplified Single-Call Order Checkout
+Processing order for 'Midnight Calligraphic Reverie' via Online Art Gallery...
+  [Inventory] Reserved Artwork #501: 'Midnight Calligraphic Reverie'.
+  [Payment]   Charged USD 892.50 from Zain-Ul-Abedin.
+  [Shipping]  Scheduled delivery to 'Model Town, Lahore' | Tracking: OAG-TRK-2026-8841
+  [Notify]    Sent order confirmation for 'Midnight Calligraphic Reverie' to Zain-Ul-Abedin (OAG-TRK-2026-8841).
+  [LOG #1] Order completed: Artwork #501 sold to Zain-Ul-Abedin (USD 892.50).
+
+  Total Singleton Log Entries: 1
